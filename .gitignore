@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Data / outputs
+cache/chart_cache/
+output/reports/
+*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
